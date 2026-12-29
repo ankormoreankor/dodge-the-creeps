@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="dodge the creeps"
-run/main_scene="uid://bi1p4t5sf2mve"
+run/main_scene="uid://wi713x1to7qh"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
