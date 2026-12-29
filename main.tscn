@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://wi713x1to7qh"]
+
+[ext_resource type="PackedScene" uid="uid://bi1p4t5sf2mve" path="res://player.tscn" id="1_ig7tw"]
+
+[sub_resource type="Curve2D" id="Curve2D_0xm2m"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 480, 2, 0, 0, 0, 0, 480, 721, 0, 0, 0, 0, 0, 720, 0, 0, 0, 0, 1, 1)
+}
+point_count = 5
+
+[node name="Main" type="Node" unique_id=438103865]
+
+[node name="Player" parent="." unique_id=631011816 instance=ExtResource("1_ig7tw")]
+position = Vector2(224, 207)
+
+[node name="MobTimer" type="Timer" parent="." unique_id=1108684849]
+wait_time = 0.5
+
+[node name="ScoreTimer" type="Timer" parent="." unique_id=216660005]
+
+[node name="StartTimer" type="Timer" parent="." unique_id=2143417104]
+wait_time = 2.0
+one_shot = true
+
+[node name="StartPosition" type="Marker2D" parent="." unique_id=580546088]
+position = Vector2(240, 450)
+
+[node name="MobPath" type="Path2D" parent="." unique_id=657786104]
+curve = SubResource("Curve2D_0xm2m")
+
+[node name="MobSpawnLocation" type="PathFollow2D" parent="MobPath" unique_id=690145968]
+position = Vector2(1, 1)
+rotation = 0.0020876795
